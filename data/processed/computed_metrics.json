@@ -1,154 +1,154 @@
 {
-  "generated_at": "2026-12-03T06:52:50.563216Z",
-  "brent_price": 91.8,
+  "generated_at": "2026-12-04T14:38:12.898932Z",
+  "brent_price": 98.28,
   "brent_baseline": 70.0,
-  "oil_change_pct": 31.1,
-  "eur_usd": 1.0856,
+  "oil_change_pct": 40.4,
+  "eur_usd": 1.0827,
   "countries": {
     "United States": {
-      "fuelUp": 12.9,
+      "fuelUp": 16.7,
       "currencyChg": -0.0,
-      "householdCost": 1368
+      "householdCost": 1577
     },
     "China": {
-      "fuelUp": 9.4,
+      "fuelUp": 12.2,
       "currencyChg": 2.9,
-      "householdCost": 923
+      "householdCost": 1018
     },
     "India": {
-      "fuelUp": 15.0,
+      "fuelUp": 19.5,
       "currencyChg": -2.2,
-      "householdCost": 790
+      "householdCost": 875
     },
     "Japan": {
-      "fuelUp": 12.0,
-      "currencyChg": -3.3,
-      "householdCost": 1138
+      "fuelUp": 15.6,
+      "currencyChg": -2.6,
+      "householdCost": 1290
     },
     "Germany": {
-      "fuelUp": 13.7,
+      "fuelUp": 17.8,
       "currencyChg": 0.0,
-      "householdCost": 1754
+      "householdCost": 1962
     },
     "United Kingdom": {
-      "fuelUp": 11.1,
-      "currencyChg": -3.8,
-      "householdCost": 1170
+      "fuelUp": 14.5,
+      "currencyChg": -4.1,
+      "householdCost": 1315
     },
     "France": {
-      "fuelUp": 10.3,
+      "fuelUp": 13.4,
       "currencyChg": 0.0,
-      "householdCost": 1201
+      "householdCost": 1348
     },
     "Brazil": {
-      "fuelUp": 7.7,
-      "currencyChg": -8.9,
-      "householdCost": 555
+      "fuelUp": 10.0,
+      "currencyChg": -9.5,
+      "householdCost": 615
     },
     "Canada": {
-      "fuelUp": 8.6,
+      "fuelUp": 11.2,
       "currencyChg": -4.2,
-      "householdCost": 746
+      "householdCost": 847
     },
     "Australia": {
-      "fuelUp": 10.7,
-      "currencyChg": -7.3,
-      "householdCost": 1025
+      "fuelUp": 13.9,
+      "currencyChg": -7.4,
+      "householdCost": 1169
     },
     "South Korea": {
-      "fuelUp": 12.9,
-      "currencyChg": 7.3,
-      "householdCost": 1574
+      "fuelUp": 16.7,
+      "currencyChg": 7.7,
+      "householdCost": 1758
     },
     "Italy": {
-      "fuelUp": 12.5,
+      "fuelUp": 16.2,
       "currencyChg": 0.0,
-      "householdCost": 1434
+      "householdCost": 1608
     },
     "Mexico": {
-      "fuelUp": 8.6,
-      "currencyChg": -14.2,
-      "householdCost": 994
+      "fuelUp": 11.2,
+      "currencyChg": -14.4,
+      "householdCost": 1082
     },
     "Indonesia": {
-      "fuelUp": 12.0,
+      "fuelUp": 15.6,
       "currencyChg": -9.6,
-      "householdCost": 1094
+      "householdCost": 1204
     },
     "Turkey": {
-      "fuelUp": 17.2,
+      "fuelUp": 22.3,
       "currencyChg": -15.9,
-      "householdCost": 2853
+      "householdCost": 3143
     },
     "Saudi Arabia": {
-      "fuelUp": 4.3,
+      "fuelUp": 5.6,
       "currencyChg": 0.1,
-      "householdCost": 2027
+      "householdCost": 2104
     },
     "Argentina": {
-      "fuelUp": 15.0,
+      "fuelUp": 19.5,
       "currencyChg": 0.5,
-      "householdCost": 2276
+      "householdCost": 2472
     },
     "South Africa": {
-      "fuelUp": 13.7,
-      "currencyChg": -9.6,
-      "householdCost": 1094
+      "fuelUp": 17.8,
+      "currencyChg": -9.1,
+      "householdCost": 1204
     },
     "Russia": {
-      "fuelUp": 3.4,
+      "fuelUp": 4.4,
       "currencyChg": -4.6,
-      "householdCost": 596
+      "householdCost": 644
     },
     "European Union": {
-      "fuelUp": 12.0,
+      "fuelUp": 15.6,
       "currencyChg": 0.0,
-      "householdCost": 1333
+      "householdCost": 1493
     },
     "Iran": {
-      "fuelUp": 36.5,
+      "fuelUp": 47.3,
       "currencyChg": -45.0,
-      "householdCost": 4675
+      "householdCost": 5075
     },
     "Israel": {
-      "fuelUp": 16.3,
+      "fuelUp": 21.2,
       "currencyChg": -4.8,
-      "householdCost": 1598
+      "householdCost": 1800
     },
     "Iraq": {
-      "fuelUp": 23.6,
+      "fuelUp": 30.6,
       "currencyChg": -0.0,
-      "householdCost": 2369
+      "householdCost": 2551
     },
     "Qatar": {
-      "fuelUp": 5.1,
+      "fuelUp": 6.7,
       "currencyChg": -0.0,
-      "householdCost": 3844
+      "householdCost": 3989
     },
     "Kuwait": {
-      "fuelUp": 6.4,
+      "fuelUp": 8.4,
       "currencyChg": 0.0,
-      "householdCost": 2458
+      "householdCost": 2560
     },
     "UAE": {
-      "fuelUp": 4.3,
+      "fuelUp": 5.6,
       "currencyChg": 0.0,
-      "householdCost": 2228
+      "householdCost": 2306
     },
     "Lebanon": {
-      "fuelUp": 38.6,
+      "fuelUp": 50.1,
       "currencyChg": -18.0,
-      "householdCost": 3990
+      "householdCost": 4368
     },
     "Syria": {
-      "fuelUp": 40.8,
+      "fuelUp": 52.9,
       "currencyChg": -22.0,
-      "householdCost": 1294
+      "householdCost": 1408
     },
     "Yemen": {
-      "fuelUp": 34.3,
+      "fuelUp": 44.5,
       "currencyChg": -15.0,
-      "householdCost": 488
+      "householdCost": 533
     }
   }
 }

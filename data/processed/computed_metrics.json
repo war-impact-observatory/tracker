@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T14:38:12.898932Z",
+  "generated_at": "2026-12-05T15:27:52.486487Z",
   "brent_price": 98.28,
   "brent_baseline": 70.0,
   "oil_change_pct": 40.4,
-  "eur_usd": 1.0827,
+  "eur_usd": 1.0801,
   "countries": {
     "United States": {
       "fuelUp": 16.7,
@@ -12,7 +12,7 @@
     },
     "China": {
       "fuelUp": 12.2,
-      "currencyChg": 2.9,
+      "currencyChg": 2.7,
       "householdCost": 1018
     },
     "India": {
@@ -22,7 +22,7 @@
     },
     "Japan": {
       "fuelUp": 15.6,
-      "currencyChg": -2.6,
+      "currencyChg": -3.1,
       "householdCost": 1290
     },
     "Germany": {
@@ -32,7 +32,7 @@
     },
     "United Kingdom": {
       "fuelUp": 14.5,
-      "currencyChg": -4.1,
+      "currencyChg": -4.4,
       "householdCost": 1315
     },
     "France": {
@@ -42,22 +42,22 @@
     },
     "Brazil": {
       "fuelUp": 10.0,
-      "currencyChg": -9.5,
+      "currencyChg": -11.0,
       "householdCost": 615
     },
     "Canada": {
       "fuelUp": 11.2,
-      "currencyChg": -4.2,
+      "currencyChg": -4.3,
       "householdCost": 847
     },
     "Australia": {
       "fuelUp": 13.9,
-      "currencyChg": -7.4,
+      "currencyChg": -8.2,
       "householdCost": 1169
     },
     "South Korea": {
       "fuelUp": 16.7,
-      "currencyChg": 7.7,
+      "currencyChg": 7.8,
       "householdCost": 1758
     },
     "Italy": {
@@ -67,7 +67,7 @@
     },
     "Mexico": {
       "fuelUp": 11.2,
-      "currencyChg": -14.4,
+      "currencyChg": -15.3,
       "householdCost": 1082
     },
     "Indonesia": {
@@ -77,7 +77,7 @@
     },
     "Turkey": {
       "fuelUp": 22.3,
-      "currencyChg": -15.9,
+      "currencyChg": -16.2,
       "householdCost": 3143
     },
     "Saudi Arabia": {
@@ -92,7 +92,7 @@
     },
     "South Africa": {
       "fuelUp": 17.8,
-      "currencyChg": -9.1,
+      "currencyChg": -10.0,
       "householdCost": 1204
     },
     "Russia": {
@@ -112,7 +112,7 @@
     },
     "Israel": {
       "fuelUp": 21.2,
-      "currencyChg": -4.8,
+      "currencyChg": -5.4,
       "householdCost": 1800
     },
     "Iraq": {

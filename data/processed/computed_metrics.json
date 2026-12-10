@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-09T20:30:24.691686Z",
+  "generated_at": "2026-12-10T22:19:22.365233Z",
   "brent_price": 101.36,
   "brent_baseline": 70.0,
   "oil_change_pct": 44.8,
-  "eur_usd": 1.088,
+  "eur_usd": 1.0855,
   "countries": {
     "United States": {
       "fuelUp": 18.5,
@@ -17,7 +17,7 @@
     },
     "India": {
       "fuelUp": 21.6,
-      "currencyChg": -1.7,
+      "currencyChg": -2.0,
       "householdCost": 914
     },
     "Japan": {
@@ -32,7 +32,7 @@
     },
     "United Kingdom": {
       "fuelUp": 16.0,
-      "currencyChg": -3.6,
+      "currencyChg": -3.9,
       "householdCost": 1378
     },
     "France": {
@@ -42,22 +42,22 @@
     },
     "Brazil": {
       "fuelUp": 11.1,
-      "currencyChg": -10.7,
+      "currencyChg": -11.2,
       "householdCost": 644
     },
     "Canada": {
       "fuelUp": 12.4,
-      "currencyChg": -4.1,
+      "currencyChg": -4.6,
       "householdCost": 894
     },
     "Australia": {
       "fuelUp": 15.4,
-      "currencyChg": -7.8,
+      "currencyChg": -7.9,
       "householdCost": 1237
     },
     "South Korea": {
       "fuelUp": 18.5,
-      "currencyChg": 7.9,
+      "currencyChg": 7.7,
       "householdCost": 1846
     },
     "Italy": {
@@ -67,17 +67,17 @@
     },
     "Mexico": {
       "fuelUp": 12.4,
-      "currencyChg": -15.2,
+      "currencyChg": -15.4,
       "householdCost": 1122
     },
     "Indonesia": {
       "fuelUp": 17.3,
-      "currencyChg": -9.4,
+      "currencyChg": -9.5,
       "householdCost": 1256
     },
     "Turkey": {
       "fuelUp": 24.7,
-      "currencyChg": -16.3,
+      "currencyChg": -16.4,
       "householdCost": 3279
     },
     "Saudi Arabia": {
@@ -92,7 +92,7 @@
     },
     "South Africa": {
       "fuelUp": 19.8,
-      "currencyChg": -9.5,
+      "currencyChg": -9.6,
       "householdCost": 1258
     },
     "Russia": {
@@ -112,7 +112,7 @@
     },
     "Israel": {
       "fuelUp": 23.5,
-      "currencyChg": -5.1,
+      "currencyChg": -5.3,
       "householdCost": 1894
     },
     "Iraq": {

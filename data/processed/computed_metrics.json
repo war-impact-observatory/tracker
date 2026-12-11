@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T22:19:22.365233Z",
+  "generated_at": "2026-12-11T23:12:09.951598Z",
   "brent_price": 101.36,
   "brent_baseline": 70.0,
   "oil_change_pct": 44.8,
-  "eur_usd": 1.0855,
+  "eur_usd": 1.082,
   "countries": {
     "United States": {
       "fuelUp": 18.5,
@@ -12,12 +12,12 @@
     },
     "China": {
       "fuelUp": 13.6,
-      "currencyChg": 2.7,
+      "currencyChg": 2.6,
       "householdCost": 1065
     },
     "India": {
       "fuelUp": 21.6,
-      "currencyChg": -2.0,
+      "currencyChg": -1.6,
       "householdCost": 914
     },
     "Japan": {
@@ -32,7 +32,7 @@
     },
     "United Kingdom": {
       "fuelUp": 16.0,
-      "currencyChg": -3.9,
+      "currencyChg": -4.3,
       "householdCost": 1378
     },
     "France": {
@@ -42,22 +42,22 @@
     },
     "Brazil": {
       "fuelUp": 11.1,
-      "currencyChg": -11.2,
+      "currencyChg": -11.7,
       "householdCost": 644
     },
     "Canada": {
       "fuelUp": 12.4,
-      "currencyChg": -4.6,
+      "currencyChg": -4.9,
       "householdCost": 894
     },
     "Australia": {
       "fuelUp": 15.4,
-      "currencyChg": -7.9,
+      "currencyChg": -8.8,
       "householdCost": 1237
     },
     "South Korea": {
       "fuelUp": 18.5,
-      "currencyChg": 7.7,
+      "currencyChg": 7.4,
       "householdCost": 1846
     },
     "Italy": {
@@ -67,7 +67,7 @@
     },
     "Mexico": {
       "fuelUp": 12.4,
-      "currencyChg": -15.4,
+      "currencyChg": -15.9,
       "householdCost": 1122
     },
     "Indonesia": {
@@ -77,7 +77,7 @@
     },
     "Turkey": {
       "fuelUp": 24.7,
-      "currencyChg": -16.4,
+      "currencyChg": -16.6,
       "householdCost": 3279
     },
     "Saudi Arabia": {
@@ -92,7 +92,7 @@
     },
     "South Africa": {
       "fuelUp": 19.8,
-      "currencyChg": -9.6,
+      "currencyChg": -9.9,
       "householdCost": 1258
     },
     "Russia": {
@@ -112,7 +112,7 @@
     },
     "Israel": {
       "fuelUp": 23.5,
-      "currencyChg": -5.3,
+      "currencyChg": -6.6,
       "householdCost": 1894
     },
     "Iraq": {

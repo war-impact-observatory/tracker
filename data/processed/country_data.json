@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:46:30.095793Z",
+  "generated_at": "2026-12-18T12:25:39.357051Z",
   "brent_price": 83.33,
   "brent_baseline": 70.0,
   "oil_change_pct": 19.0,
@@ -34,7 +34,7 @@
       "severity": "high",
       "ffShare": 36,
       "fuelUp": 5.8,
-      "currencyChg": 2.1,
+      "currencyChg": 2.2,
       "householdCost": 802
     },
     {
@@ -48,7 +48,7 @@
       "severity": "critical",
       "ffShare": 48,
       "fuelUp": 9.2,
-      "currencyChg": -1.2,
+      "currencyChg": -1.4,
       "householdCost": 681
     },
     {
@@ -62,7 +62,7 @@
       "severity": "high",
       "ffShare": 22,
       "fuelUp": 7.4,
-      "currencyChg": -3.7,
+      "currencyChg": -3.2,
       "householdCost": 944
     },
     {
@@ -90,7 +90,7 @@
       "severity": "high",
       "ffShare": 19,
       "fuelUp": 6.8,
-      "currencyChg": -5.9,
+      "currencyChg": -5.8,
       "householdCost": 988
     },
     {
@@ -118,7 +118,7 @@
       "severity": "moderate",
       "ffShare": 35,
       "fuelUp": 4.7,
-      "currencyChg": -12.0,
+      "currencyChg": -11.4,
       "householdCost": 476
     },
     {
@@ -146,7 +146,7 @@
       "severity": "moderate",
       "ffShare": 19,
       "fuelUp": 6.6,
-      "currencyChg": -11.0,
+      "currencyChg": -10.3,
       "householdCost": 840
     },
     {
@@ -160,7 +160,7 @@
       "severity": "critical",
       "ffShare": 24,
       "fuelUp": 7.9,
-      "currencyChg": 5.6,
+      "currencyChg": 6.1,
       "householdCost": 1331
     },
     {
@@ -202,7 +202,7 @@
       "severity": "high",
       "ffShare": 50,
       "fuelUp": 7.4,
-      "currencyChg": -9.6,
+      "currencyChg": -9.8,
       "householdCost": 955
     },
     {
@@ -216,7 +216,7 @@
       "severity": "critical",
       "ffShare": 37,
       "fuelUp": 10.5,
-      "currencyChg": -16.8,
+      "currencyChg": -16.9,
       "householdCost": 2472
     },
     {
@@ -315,7 +315,7 @@
       "severity": "critical",
       "ffShare": 22,
       "fuelUp": 10.0,
-      "currencyChg": -8.4,
+      "currencyChg": -8.0,
       "householdCost": 1338,
       "participant": true
     },

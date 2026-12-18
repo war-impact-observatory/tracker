@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T12:46:30.045486Z",
+  "generated_at": "2026-12-18T12:25:39.270378Z",
   "brent_price": 83.33,
   "brent_baseline": 70.0,
   "oil_change_pct": 19.0,
-  "eur_usd": 1.0704,
+  "eur_usd": 1.0711,
   "countries": {
     "United States": {
       "fuelUp": 7.9,
@@ -12,17 +12,17 @@
     },
     "China": {
       "fuelUp": 5.8,
-      "currencyChg": 2.1,
+      "currencyChg": 2.2,
       "householdCost": 802
     },
     "India": {
       "fuelUp": 9.2,
-      "currencyChg": -1.2,
+      "currencyChg": -1.4,
       "householdCost": 681
     },
     "Japan": {
       "fuelUp": 7.4,
-      "currencyChg": -3.7,
+      "currencyChg": -3.2,
       "householdCost": 944
     },
     "Germany": {
@@ -32,7 +32,7 @@
     },
     "United Kingdom": {
       "fuelUp": 6.8,
-      "currencyChg": -5.9,
+      "currencyChg": -5.8,
       "householdCost": 988
     },
     "France": {
@@ -42,7 +42,7 @@
     },
     "Brazil": {
       "fuelUp": 4.7,
-      "currencyChg": -12.0,
+      "currencyChg": -11.4,
       "householdCost": 476
     },
     "Canada": {
@@ -52,12 +52,12 @@
     },
     "Australia": {
       "fuelUp": 6.6,
-      "currencyChg": -11.0,
+      "currencyChg": -10.3,
       "householdCost": 840
     },
     "South Korea": {
       "fuelUp": 7.9,
-      "currencyChg": 5.6,
+      "currencyChg": 6.1,
       "householdCost": 1331
     },
     "Italy": {
@@ -72,12 +72,12 @@
     },
     "Indonesia": {
       "fuelUp": 7.4,
-      "currencyChg": -9.6,
+      "currencyChg": -9.8,
       "householdCost": 955
     },
     "Turkey": {
       "fuelUp": 10.5,
-      "currencyChg": -16.8,
+      "currencyChg": -16.9,
       "householdCost": 2472
     },
     "Saudi Arabia": {
@@ -112,7 +112,7 @@
     },
     "Israel": {
       "fuelUp": 10.0,
-      "currencyChg": -8.4,
+      "currencyChg": -8.0,
       "householdCost": 1338
     },
     "Iraq": {

@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T12:25:39.270378Z",
+  "generated_at": "2026-12-19T11:48:08.853248Z",
   "brent_price": 83.33,
   "brent_baseline": 70.0,
   "oil_change_pct": 19.0,
-  "eur_usd": 1.0711,
+  "eur_usd": 1.0704,
   "countries": {
     "United States": {
       "fuelUp": 7.9,
@@ -17,12 +17,12 @@
     },
     "India": {
       "fuelUp": 9.2,
-      "currencyChg": -1.4,
+      "currencyChg": -1.5,
       "householdCost": 681
     },
     "Japan": {
       "fuelUp": 7.4,
-      "currencyChg": -3.2,
+      "currencyChg": -3.4,
       "householdCost": 944
     },
     "Germany": {
@@ -32,7 +32,7 @@
     },
     "United Kingdom": {
       "fuelUp": 6.8,
-      "currencyChg": -5.8,
+      "currencyChg": -5.6,
       "householdCost": 988
     },
     "France": {
@@ -42,17 +42,17 @@
     },
     "Brazil": {
       "fuelUp": 4.7,
-      "currencyChg": -11.4,
+      "currencyChg": -10.5,
       "householdCost": 476
     },
     "Canada": {
       "fuelUp": 5.3,
-      "currencyChg": -5.6,
+      "currencyChg": -5.5,
       "householdCost": 617
     },
     "Australia": {
       "fuelUp": 6.6,
-      "currencyChg": -10.3,
+      "currencyChg": -9.9,
       "householdCost": 840
     },
     "South Korea": {
@@ -67,17 +67,17 @@
     },
     "Mexico": {
       "fuelUp": 5.3,
-      "currencyChg": -15.6,
+      "currencyChg": -16.4,
       "householdCost": 883
     },
     "Indonesia": {
       "fuelUp": 7.4,
-      "currencyChg": -9.8,
+      "currencyChg": -9.7,
       "householdCost": 955
     },
     "Turkey": {
       "fuelUp": 10.5,
-      "currencyChg": -16.9,
+      "currencyChg": -17.1,
       "householdCost": 2472
     },
     "Saudi Arabia": {
@@ -92,7 +92,7 @@
     },
     "South Africa": {
       "fuelUp": 8.4,
-      "currencyChg": -11.2,
+      "currencyChg": -11.5,
       "householdCost": 952
     },
     "Russia": {
@@ -112,7 +112,7 @@
     },
     "Israel": {
       "fuelUp": 10.0,
-      "currencyChg": -8.0,
+      "currencyChg": -6.4,
       "householdCost": 1338
     },
     "Iraq": {
